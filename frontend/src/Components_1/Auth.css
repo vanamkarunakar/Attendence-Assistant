@@ -1,0 +1,92 @@
+
+.Auth-form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+  }
+  
+  .Auth-form {
+    width: 420px;
+    box-shadow: rgb(0 0 0 / 16%) 1px 1px 10px;
+    padding-top: 30px;
+    padding-bottom: 20px;
+    border-radius: 8px;
+    background-color: white;
+  }
+  
+  .Auth-form-content {
+    padding-left: 12%;
+    padding-right: 12%;
+  }
+  
+  .Auth-form-title {
+    text-align: center;
+    margin-bottom: 1em;
+    font-size: 24px;
+    color: rgb(34, 34, 34);
+    font-weight: 800;
+  }
+
+  .text-center{
+    color: black;
+    font-weight: 900;
+  }
+
+  .link-primary{
+    background-color: aqua;
+  }
+
+  .link-primary:hover{
+    background-color: aquamarine;
+  }
+  
+  label {
+    font-size: 14px;
+    font-weight: 600;
+    color: rgb(34, 34, 34);
+  }
+
+  .btn-1{
+    background-color: rgb(3, 62, 150);
+    color: azure;
+    font-weight: bolder;
+  }
+
+  .btn-1:hover{
+    background-color: rgb(40, 95, 246);
+  }
+
+  .link-primary-1{
+    background-color: rgb(34, 204, 204);
+    padding: 5px;
+    border: 2px solid blue;
+    cursor: pointer;
+  }
+
+  .link-primary-1:hover{
+    background-color: aquamarine;
+    color: blue;
+  }
+
+  .btn-2{
+    background-color: rgb(85, 85, 236);
+    color: azure;
+    font-weight: bolder;
+  }
+
+  .btn-2:hover{
+    background-color: blue;
+  }
+
+  .Auth-form-title-1 {
+    text-align: center;
+    margin-top: 3em;
+    font-size: 24px;
+    color: rgb(34, 34, 34);
+    font-weight: 800;
+  }
+  
+
+  
